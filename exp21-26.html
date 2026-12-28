@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 21-26 | Pseudo-Classes & CSS Animations</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .interactive-btn {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+    .interactive-btn:hover {
+      background-color: #1d4ed8;
+      transform: scale(1.08);
+    }
+    .interactive-btn:active {
+      transform: scale(0.95);
+      background-color: #1e3a8a;
+    }
+    .badge-heading::before {
+      content: "★ ";
+      color: #f59e0b;
+    }
+    .badge-heading::after {
+      content: " [NEW]";
+      font-size: 0.75em;
+      color: #dc2626;
+    }
+    @keyframes pulseFade {
+      0% { opacity: 0.4; transform: translateY(0px); }
+      50% { opacity: 1; transform: translateY(-6px); }
+      100% { opacity: 0.4; transform: translateY(0px); }
+    }
+    .animated-box {
+      margin-top: 20px;
+      padding: 20px;
+      background-color: #fef3c7;
+      border: 2px solid #f59e0b;
+      border-radius: 8px;
+      text-align: center;
+      animation: pulseFade 2.5s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body>
+  <header class="main-header">
+    <h1>Experiments 21–26: Pseudo-Classes, Pseudo-Elements & Animations</h1>
+    <a href="index.html" class="nav-back">← Back to Practical File Index</a>
+  </header>
+
+  <main class="container">
+    <section class="section-box">
+      <h2 class="badge-heading">Pseudo-Elements (::before & ::after)</h2>
+      <p style="margin: 10px 0 20px;">The star before and the <code>[NEW]</code> tag after the heading above are inserted purely with CSS.</p>
+
+      <h3>Interactive Button (:hover & :active)</h3>
+      <p style="margin-bottom: 10px;">Hover over or click and hold the button below:</p>
+      <button class="interactive-btn">Hover & Click Me</button>
+
+      <div class="animated-box">
+        <strong>Keyframe Animation:</strong> This card continuously fades and floats using <code>@keyframes</code>.
+      </div>
+    </section>
+  </main>
+  <footer><p>IWT Practical File | Arshdeep</p></footer>
+</body>
+</html>

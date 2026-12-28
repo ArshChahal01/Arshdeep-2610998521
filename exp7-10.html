@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IWT Practical File Contact Form and HTML Product Listing Table">
+  <meta name="keywords" content="HTML Form, HTML Table, SEO Meta Tags, Favicon">
+  <meta name="author" content="Arshdeep">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+  <title>Exp 7-10 | Forms, Tables & SEO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>Experiments 7–10: Contact Form, Product Table & SEO</h1>
+    <a href="index.html" class="nav-back">← Back to Practical File Index</a>
+  </header>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>Product Listing (HTML Table)</h2>
+      <table border="1" cellspacing="4" cellpadding="10" style="width:100%; border-collapse: collapse; margin-top: 10px; text-align: left;">
+        <thead style="background-color: #b71c1c; color: white;">
+          <tr>
+            <th>Product ID</th>
+            <th>Product Name</th>
+            <th>Category</th>
+            <th align="right">Price (INR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>P101</td>
+            <td>Mechanical Keyboard</td>
+            <td>Accessories</td>
+            <td align="right">₹3,499</td>
+          </tr>
+          <tr>
+            <td>P102</td>
+            <td>27-Inch IPS Monitor</td>
+            <td>Displays</td>
+            <td align="right">₹14,999</td>
+          </tr>
+          <tr>
+            <td>P103</td>
+            <td>USB-C Hub Adapter</td>
+            <td>Peripherals</td>
+            <td align="right">₹1,299</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section-box">
+      <h2>Customer Contact Form</h2>
+      <form action="#" method="post" style="display: flex; flex-direction: column; gap: 12px; margin-top: 10px;">
+        <label>Full Name: <input type="text" name="name" required style="width:100%; padding:8px;"></label>
+        <label>Email Address: <input type="email" name="email" required style="width:100%; padding:8px;"></label>
+        
+        <div>
+          <strong>Inquiry Type (Radio):</strong><br>
+          <label><input type="radio" name="inquiry" value="support" checked> Support</label>
+          <label style="margin-left: 15px;"><input type="radio" name="inquiry" value="sales"> Sales</label>
+        </div>
+
+        <label>Select Department (Dropdown):
+          <select name="dept" style="width:100%; padding:8px;">
+            <option value="cse">Computer Science</option>
+            <option value="aift">AI & Future Technologies</option>
+            <option value="ece">Electronics</option>
+          </select>
+        </label>
+
+        <div>
+          <strong>Interests (Checkboxes):</strong><br>
+          <label><input type="checkbox" name="interest" value="web"> Web Dev</label>
+          <label style="margin-left: 15px;"><input type="checkbox" name="interest" value="ai"> Artificial Intelligence</label>
+        </div>
+
+        <label>Message (Text Area):
+          <textarea name="message" rows="4" style="width:100%; padding:8px;" placeholder="Write your message here..."></textarea>
+        </label>
+
+        <button type="submit" class="btn" style="border:none; cursor:pointer; width: 150px;">Submit Form</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>IWT Practical File | Arshdeep</p></footer>
+</body>
+</html>
+

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 11-12 | CSS Selectors & Specificity</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Internal CSS -->
+  <style>
+    p.specificity-demo {
+      color: blue; /* Element + Class selector */
+      font-weight: bold;
+    }
+    .class-box {
+      background-color: #e3f2fd;
+      padding: 15px;
+      border-left: 5px solid #1565c0;
+      margin-bottom: 10px;
+    }
+    #unique-id-box {
+      background-color: #e8f5e9;
+      padding: 15px;
+      border-left: 5px solid #2e7d32;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="main-header">
+    <h1>Experiments 11–12: CSS Selectors & Rule Precedence</h1>
+    <a href="index.html" class="nav-back">← Back to Practical File Index</a>
+  </header>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>1. Element, Class, and ID Selectors</h2>
+      <p style="margin-bottom: 10px;">This paragraph is styled using an <strong>Element Selector</strong> (<code>p</code>).</p>
+      <div class="class-box">This container is styled using a <strong>Class Selector</strong> (<code>.class-box</code>).</div>
+      <div id="unique-id-box">This container is styled using an <strong>ID Selector</strong> (<code>#unique-id-box</code>), which has higher specificity than a class.</div>
+    </section>
+
+    <section class="section-box">
+      <h2>2. CSS Precedence: Inline vs Internal vs External</h2>
+      <p class="specificity-demo" style="color: #d32f2f;">
+        This text has External CSS (dark gray), Internal CSS (blue), and Inline CSS (red). Because <strong>Inline CSS</strong> has the highest specificity, the text renders in red.
+      </p>
+      <p class="specificity-demo">
+        This text uses <strong>Internal CSS</strong> (blue), overriding the default External CSS color.
+      </p>
+    </section>
+  </main>
+  <footer><p>IWT Practical File | Arshdeep</p></footer>
+</body>
+</html>
+

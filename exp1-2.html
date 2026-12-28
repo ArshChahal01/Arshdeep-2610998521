@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 1-2 | Client-Server & HTTP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>Experiments 1–2: Client–Server Architecture & HTTP Observation</h1>
+    <a href="index.html" class="nav-back">← Back to Practical File Index</a>
+  </header>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>1. Client–Server Architecture</h2>
+      <p>The web operates on a <strong>request-response model</strong> between two entities:</p>
+      <ul style="margin-left: 20px; margin-top: 10px;">
+        <li><strong>Client (Web Browser):</strong> Sends an HTTP/HTTPS request for a webpage or resource using a URL.</li>
+        <li><strong>Server (Web Server):</strong> Processes the request, fetches or generates the required HTML, CSS, JS, or media files, and returns an HTTP response.</li>
+      </ul>
+    </section>
+
+    <section class="section-box">
+      <h2>2. Observing HTTP Requests & Responses in DevTools</h2>
+      <ol style="margin-left: 20px; margin-top: 10px;">
+        <li>Open Browser Developer Tools (<code>Cmd + Option + I</code> on Mac or <code>F12</code> on Windows).</li>
+        <li>Navigate to the <strong>Network</strong> tab and reload the page.</li>
+        <li>Inspect any request to view:
+          <ul style="margin-left: 20px;">
+            <li><strong>Request URL & Method:</strong> e.g., <code>GET</code></li>
+            <li><strong>Status Code:</strong> e.g., <code>200 OK</code>, <code>304 Not Modified</code>, <code>404 Not Found</code></li>
+            <li><strong>Response Headers:</strong> <code>Content-Type: text/html</code>, <code>Server</code>, <code>Cache-Control</code></li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer><p>IWT Practical File | Arshdeep</p></footer>
+</body>
+</html>
+

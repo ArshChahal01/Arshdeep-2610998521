@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 17-20 | Flexbox & Responsive Design</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .flex-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #1e293b;
+      padding: 15px 25px;
+      border-radius: 8px;
+      color: white;
+    }
+    .flex-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+    .flex-links a {
+      color: white;
+      text-decoration: none;
+    }
+    .responsive-wrapper {
+      min-width: 280px;
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #e0f2fe;
+      border-radius: 8px;
+    }
+    /* Media Query for Mobile Devices */
+    @media (max-width: 650px) {
+      .flex-navbar {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .flex-links {
+        flex-direction: column;
+        align-items: center;
+      }
+      .responsive-wrapper {
+        background: #fce7f3;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="main-header">
+    <h1>Experiments 17–20: Flexbox Navbar & Media Queries</h1>
+    <a href="index.html" class="nav-back">← Back to Practical File Index</a>
+  </header>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>Responsive Flexbox Navigation Bar</h2>
+      <p style="margin-bottom: 15px;">Resize your browser window below <code>650px</code> to see the navigation bar stack vertically and change background color.</p>
+      
+      <nav class="flex-navbar">
+        <div class="brand"><strong>ChitkaraTech</strong></div>
+        <ul class="flex-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="responsive-wrapper">
+        <h3>Adaptive Container (<code>min-width: 280px</code>, <code>max-width: 900px</code>)</h3>
+        <p>On desktop screens (> 650px), this box is light blue. On mobile screens (&le; 650px), the media query switches it to light pink.</p>
+      </div>
+    </section>
+  </main>
+  <footer><p>IWT Practical File | Arshdeep</p></footer>
+</body>
+</html>

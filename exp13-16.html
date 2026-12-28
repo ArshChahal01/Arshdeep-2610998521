@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 13-16 | CSS Box Model & Units</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .box-model-demo {
+      width: 80%; /* Percentage unit */
+      background-color: #fff3e0;
+      border: 6px solid #ef6c00; /* Border */
+      padding: 25px; /* Inner spacing (px) */
+      margin: 20px auto; /* Outer spacing */
+      text-align: center;
+    }
+    .unit-rem { font-size: 1.5rem; color: #1b5e20; }
+    .unit-em { font-size: 1.2em; color: #0d47a1; }
+    .unit-px { font-size: 18px; color: #4a148c; }
+  </style>
+</head>
+<body>
+  <header class="main-header">
+    <h1>Experiments 13–16: CSS Box Model & Measurement Units</h1>
+    <a href="index.html" class="nav-back">← Back to Practical File Index</a>
+  </header>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>1. CSS Box Model Illustration</h2>
+      <div class="box-model-demo">
+        <strong>Content Area</strong><br>
+        Width: <code>80%</code> | Padding: <code>25px</code> | Border: <code>6px solid</code> | Margin: <code>20px auto</code>
+      </div>
+    </section>
+
+    <section class="section-box">
+      <h2>2. CSS Units Comparison (px, rem, em, %)</h2>
+      <p class="unit-px">Text sized at <strong>18px</strong> (Absolute pixel unit).</p>
+      <p class="unit-rem">Text sized at <strong>1.5rem</strong> (Relative to root html font-size).</p>
+      <div style="font-size: 20px; margin-top: 10px;">
+        Parent div (20px): <span class="unit-em">Child text at <strong>1.2em</strong> (24px, relative to parent).</span>
+      </div>
+    </section>
+  </main>
+  <footer><p>IWT Practical File | Arshdeep</p></footer>
+</body>
+</html>
+
